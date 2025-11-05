@@ -1,0 +1,9 @@
+GET http://127.0.0.1:8000
+Accept: application/json
+User-Agent: IntelliJ HTTP Client/PyCharm 2025.2.4
+Accept-Encoding: br, deflate, gzip, x-gzip
+
+<> 2025-11-05T131313.200.json
+
+###
+
